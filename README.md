@@ -62,8 +62,6 @@ Aqui você encontrará meus produtos, sistemas e ferramentas desenvolvidos para 
 
 ⚙️ Soluções tecnológicas.
 
-🖨️ Projetos de impressão 3D.
-
 *Novidades e novos projetos em desenvolvimento!*
 
 ---
