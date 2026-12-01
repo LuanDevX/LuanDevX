@@ -4,8 +4,7 @@
 
 
 
-<h1 data-importer="text" align="left">👋 Olá! Eu sou LuanDevX</h1>
-
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=22&letterSpacing=1&duration=3000&pause=1000&delay=500&color=00A3FF&center=true&vCenter=true&width=600&height=100&lines=%F0%9F%91%91+LuanDevX+%7C+Desenvolvendo+o+Futuro)](https://git.io/typing-svg)
 ###
 
 <p data-importer="text" align="left">💻 Desenvolvedor de Sistemas | 🎨 Designer | 🚀 Criador de Soluções<br><br>Sou apaixonado por tecnologia, desenvolvimento e inovação. Estou sempre aprendendo, criando projetos e transformando ideias em realidade.</p>
