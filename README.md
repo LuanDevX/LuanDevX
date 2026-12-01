@@ -68,15 +68,25 @@ Aqui você encontrará meus produtos, sistemas e ferramentas desenvolvidos para 
 
 ---
 
-## 📊 Estatísticas do GitHub
+
+## 📊 Estatísticas e atividade
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=LuanDevX&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br" />
+![GitHub](https://img.shields.io/badge/GitHub-LuanDevX-007BFF?style=for-the-badge&logo=github&logoColor=white)
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LuanDevX&layout=compact&theme=tokyonight&hide_border=true" />
+![Status](https://img.shields.io/badge/Status-Em%20desenvolvimento-00A3FF?style=for-the-badge)
+
+![Foco](https://img.shields.io/badge/Foco-Tecnologia%20e%20Inova%C3%A7%C3%A3o-0057B8?style=for-the-badge)
 
 </div>
+
+<div align="center">
+
+🚀 **Sempre aprendendo. Sempre evoluindo.**
+
+</div>
+
 
 ---
 
